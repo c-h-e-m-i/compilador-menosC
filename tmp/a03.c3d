@@ -1,0 +1,105 @@
+  0 INCTOP              ,            ,  i:  12    
+  1 GOTOS               ,            ,  e:  25    
+  2 PUSHFP              ,            ,            
+  3 FPTOP               ,            ,            
+  4 INCTOP              ,            ,  i:   6    
+  5 EASIG     p: (1, -3),            ,  p: (1,  1)
+  6 EASIG     p: (1, -4),            ,  p: (1,  2)
+  7 ESUM      p: (1,  1),  p: (1,  2),  p: (1,  3)
+  8 EASIG     p: (1,  3),            ,  p: (1,  0)
+  9 EASIG     p: (1,  3),            ,  p: (1,  4)
+ 10 EASIG     p: (1,  0),            ,  p: (1,  5)
+ 11 EASIG     p: (1,  5),            ,  p: (1, -5)
+ 12 TOPFP               ,            ,            
+ 13 FPPOP               ,            ,            
+ 14 RET                 ,            ,            
+ 15 PUSHFP              ,            ,            
+ 16 FPTOP               ,            ,            
+ 17 INCTOP              ,            ,  i:   3    
+ 18 EASIG     p: (1, -3),            ,  p: (1,  0)
+ 19 EASIG     p: (1, -4),            ,  p: (1,  1)
+ 20 EDIVI     p: (1,  0),  p: (1,  1),  p: (1,  2)
+ 21 EASIG     p: (1,  2),            ,  p: (1, -5)
+ 22 TOPFP               ,            ,            
+ 23 FPPOP               ,            ,            
+ 24 RET                 ,            ,            
+ 25 PUSHFP              ,            ,            
+ 26 FPTOP               ,            ,            
+ 27 INCTOP              ,            ,  i:  36    
+ 28 EASIG     i:   9    ,            ,  p: (1,  1)
+ 29 EASIG     p: (1,  1),            ,  p: (1,  0)
+ 30 EASIG     p: (1,  1),            ,  p: (1,  2)
+ 31 EASIG     p: (1,  0),            ,  p: (1,  3)
+ 32 EASIG     i:   0    ,            ,  p: (1,  4)
+ 33 EASIG     i:   1    ,            ,  p: (1,  5)
+ 34 EMAYEQ    p: (1,  3),  p: (1,  4),  e:  36    
+ 35 EASIG     i:   0    ,            ,  p: (1,  5)
+ 36 EIGUAL    p: (1,  5),  i:   1    ,  e:  44    
+ 37 GOTOS               ,            ,  e:  49    
+ 38 EASIG     p: (1,  0),            ,  p: (1,  6)
+ 39 EASIG     i:   1    ,            ,  p: (1,  7)
+ 40 ESUM      p: (1,  6),  p: (1,  7),  p: (1,  8)
+ 41 EASIG     p: (1,  8),            ,  p: (1,  0)
+ 42 EASIG     p: (1,  8),            ,  p: (1,  9)
+ 43 GOTOS               ,            ,  e:  31    
+ 44 EASIG     p: (1,  0),            ,  p: (1, 10)
+ 45 EASIG     p: (1,  0),            ,  p: (1, 11)
+ 46 EVA       p: (0,  2),  p: (1, 10),  p: (1, 11)
+ 47 EASIG     p: (1, 11),            ,  p: (1, 12)
+ 48 GOTOS               ,            ,  e:  38    
+ 49 EREAD               ,            ,  p: (0,  0)
+ 50 EREAD               ,            ,  p: (0,  1)
+ 51 EASIG     p: (0,  0),            ,  p: (1, 13)
+ 52 EASIG     i:   0    ,            ,  p: (1, 14)
+ 53 EASIG     i:   1    ,            ,  p: (1, 15)
+ 54 EMAYEQ    p: (1, 13),  p: (1, 14),  e:  56    
+ 55 EASIG     i:   0    ,            ,  p: (1, 15)
+ 56 EASIG     p: (0,  0),            ,  p: (1, 16)
+ 57 EASIG     i:   9    ,            ,  p: (1, 17)
+ 58 EASIG     i:   1    ,            ,  p: (1, 18)
+ 59 EMENEQ    p: (1, 16),  p: (1, 17),  e:  61    
+ 60 EASIG     i:   0    ,            ,  p: (1, 18)
+ 61 EMULT     p: (1, 15),  p: (1, 18),  p: (1, 19)
+ 62 EMENEQ    p: (1, 19),  i:   1    ,  e:  64    
+ 63 EASIG     i:   1    ,            ,  p: (1, 19)
+ 64 EASIG     p: (0,  1),            ,  p: (1, 20)
+ 65 EASIG     i:   0    ,            ,  p: (1, 21)
+ 66 EASIG     i:   1    ,            ,  p: (1, 22)
+ 67 EMAYEQ    p: (1, 20),  p: (1, 21),  e:  69    
+ 68 EASIG     i:   0    ,            ,  p: (1, 22)
+ 69 EASIG     p: (0,  1),            ,  p: (1, 23)
+ 70 EASIG     i:   9    ,            ,  p: (1, 24)
+ 71 EASIG     i:   1    ,            ,  p: (1, 25)
+ 72 EMENEQ    p: (1, 23),  p: (1, 24),  e:  74    
+ 73 EASIG     i:   0    ,            ,  p: (1, 25)
+ 74 EMULT     p: (1, 22),  p: (1, 25),  p: (1, 26)
+ 75 EMENEQ    p: (1, 26),  i:   1    ,  e:  77    
+ 76 EASIG     i:   1    ,            ,  p: (1, 26)
+ 77 EMULT     p: (1, 19),  p: (1, 26),  p: (1, 27)
+ 78 EMENEQ    p: (1, 27),  i:   1    ,  e:  80    
+ 79 EASIG     i:   1    ,            ,  p: (1, 27)
+ 80 EIGUAL    p: (1, 27),  i:   0    ,  e: 100    
+ 81 INCTOP              ,            ,  i:   1    
+ 82 INCTOP              ,            ,  i:   1    
+ 83 EASIG     p: (0,  0),            ,  p: (1, 28)
+ 84 EAV       p: (0,  2),  p: (1, 28),  p: (1, 29)
+ 85 EASIG     p: (0,  1),            ,  p: (1, 30)
+ 86 EAV       p: (0,  2),  p: (1, 30),  p: (1, 31)
+ 87 EPUSH               ,            ,  p: (1, 31)
+ 88 EPUSH               ,            ,  p: (1, 29)
+ 89 CALL                ,            ,  e:   2    
+ 90 DECTOP              ,            ,  i:   2    
+ 91 EPOP                ,            ,  p: (1, 32)
+ 92 EASIG     i:   2    ,            ,  p: (1, 33)
+ 93 EPUSH               ,            ,  p: (1, 33)
+ 94 EPUSH               ,            ,  p: (1, 32)
+ 95 CALL                ,            ,  e:  15    
+ 96 DECTOP              ,            ,  i:   2    
+ 97 EPOP                ,            ,  p: (1, 34)
+ 98 EWRITE              ,            ,  p: (1, 34)
+ 99 GOTOS               ,            ,  e: 100    
+100 EASIG     i:   0    ,            ,  p: (1, 35)
+101 EASIG     p: (1, 35),            ,  p: (1, -3)
+102 TOPFP               ,            ,            
+103 FPPOP               ,            ,            
+104 FIN                 ,            ,            
